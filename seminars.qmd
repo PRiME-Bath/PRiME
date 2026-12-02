@@ -10,7 +10,6 @@ The seminar schedule will be updated throughout the year and can be accessed on 
 
 | Date       | Speaker | Institution | Title |
 |:----------:|:-------:|:-----------:|:-----:|
-| 02/12/2026 | [Simon Fairfax](https://www.liverpool.ac.uk/people/simon-fairfax) | University of Liverpool | [Building a Mathematics Student Community Through Peer Learning](#SF-02-12-2026)|
 | 03/02/2027 | [Michael Grove](https://www.birmingham.ac.uk/staff/profiles/maths/grove-michael) | University of Birmingham | [What Is a Mathematics Degree For? Skills and Judgement in an Age of AI](#MG-03-02-2027) |
 | 10/02/2027 | [Joel Haddley](https://www.liverpool.ac.uk/people/joel-haddley) | University of Liverpool | [TBD](#JH-10-02-2027) |
 | 03/03/2027 | [James Foadi](https://researchportal.bath.ac.uk/en/persons/james-foadi/) | University of Bath | [TBD](#JF-03-03-2027) |
@@ -53,7 +52,7 @@ In this talk I will walk through some of the ~15 articles soon to be available o
 :::{.column width=88%}
 **Speaker**:  [Joshua Lim](https://www.bath.ac.uk/teams/centre-for-learning-teaching-clt/) (University of Bath)
 
-**Recording**:  [Link](https://uniofbath.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fa249833-20b2-48a1-a538-b50600c965d8)
+[Link to Resources](resources/Accessibility2026.qmd)
 
 :::{.callout-note title="Abstract" icon=false collapse=false}
 When people think about accessibility in mathematics, the focus is often on making equations accessible to screen readers. While this is an essential part of making mathematical content accessible, students' experience of learning maths goes far beyond equations.  From lectures, visualisations and handwritten notes to recordings, assessments and digital resources, accessibility barriers can arise throughout the learning journey.  This seminar explores common barriers in mathematics education and highlights practical approaches that can make learning more flexible, effective and inclusive for everyone.
@@ -72,6 +71,8 @@ When people think about accessibility in mathematics, the focus is often on maki
 :::
 :::{.column width=88%}
 **Speaker**:  [Simon Fairfax](https://www.liverpool.ac.uk/people/simon-fairfax) (University of Liverpool)
+
+[Link to resources](resources/Community2026.qmd)
 
 :::{.callout-note title="Abstract" icon=false collapse=false}
 Peer learning can support students academically while helping them build connections within a mathematics department. This talk shares experience of developing peer learning across the curriculum and beyond the classroom at the University of Liverpool. It explores three core initiatives: Learning Assistants (LAs), who support teaching across an increasing number of modules; Peer Assisted Learning (PAL), focusing on student engagement and the development of peer leaders; and Maths Café, which provides opportunities for students from different year groups and educational backgrounds to connect beyond formal teaching. Reflecting on student and staff feedback, evaluations and practical experience, the talk shares lessons on student leadership, communication, engagement, and staff commitment. Furthermore, the talk will consider how different forms of peer learning can complement one another to support students and build a stronger mathematics student community.
@@ -258,9 +259,7 @@ This pilot project was funded by the Teaching Development Fund.
 :::{.column width=88%}
 **Speaker**:  [Waleed A Ali](https://walben-ali.github.io/waleed-ali-webpage/) (University of Bath)
 
-University of Bath
-
-**Resources**: [Link](https://prime-bath.github.io/PRiME/resources/Interactivity2026.html)
+[Link to resources](resources/Interactivity2026.qmd)
 
 :::{.callout-note title="Abstract" icon=false collapse=true}
 Engagement and interactivity of university students within the classroom has been an issue in universities, even more so in recent years.  This talk will give an overview into some of the issues that might be causing this decline, from pedagogical, physical, psychological and environmental perspectives.  This talk will aim to share some ideas that the maths department has done to increase student engagement and interactivity as well as talking about some research into the area.
@@ -342,9 +341,7 @@ In virtually all teaching contexts where instructors design their own classroom 
 :::{.column width=88%}
 **Speaker**:  [Waleed Ali](https://researchportal.bath.ac.uk/en/persons/waleed-ali) (University of Bath)
 
-**Recording**:  [Link](https://uniofbath.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=30d7c505-a2a2-4daa-a36b-b22e00dc2831)
-
-**Resources**:  [Link](https://prime-bath.github.io/PRiME/resources/HEA2024.html)
+[Link to resources](resources/HEA2024.qmd)
 
 :::{.callout-note title="Abstract" icon=false collapse=true}
 This session will be open to everyone; staff, postgraduate students and anyone involved in teaching or teaching-based leadership roles. I will be giving an overview about applying for HEA Fellowships, especially after the release of the new specifications that will take effect in January 2025. The session will cover all the requirements for applying for the different HEA accreditations that the university provides (Associate Fellow, Fellow and Senior Fellow); following, there will be a Q&A session where I'll answer any questions you might have about the accreditation process.  Resources can be found [here](https://prime-bath.github.io/PRiME/resources/HEA2024.html).

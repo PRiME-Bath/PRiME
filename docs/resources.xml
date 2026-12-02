@@ -10,7 +10,28 @@
 <atom:link href="https://prime-bath.github.io/PRiME/resources.xml" rel="self" type="application/rss+xml"/>
 <description>Practice-based research group in mathematical sciences education and pedagogy</description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Wed, 18 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Building a Mathematics Student Community Through Peer Learning</title>
+  <dc:creator>Simon Fairfax</dc:creator>
+  <link>https://prime-bath.github.io/PRiME/resources/Community2026.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><br></p>
+<p>Peer learning can support students academically while helping them build connections within a mathematics department. This talk shares experience of developing peer learning across the curriculum and beyond the classroom at the University of Liverpool. It explores three core initiatives: Learning Assistants (LAs), who support teaching across an increasing number of modules; Peer Assisted Learning (PAL), focusing on student engagement and the development of peer leaders; and Maths Café, which provides opportunities for students from different year groups and educational backgrounds to connect beyond formal teaching. Reflecting on student and staff feedback, evaluations and practical experience, the talk shares lessons on student leadership, communication, engagement, and staff commitment. Furthermore, the talk will consider how different forms of peer learning can complement one another to support students and build a stronger mathematics student community.</p>
+<p><a href="https://computingservices-my.sharepoint.com/:p:/g/personal/waaa21_bath_ac_uk/IQBw-_mS39nkTZpNqwvPl5ZGAca8q4SDVMegg5v3yMw9Bu4?e=lUFgvI">Link to presentation</a></p>
+<p><a href="">Link to recording</a></p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Community</category>
+  <guid>https://prime-bath.github.io/PRiME/resources/Community2026.html</guid>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Digital Accessibility in Maths: Making Things Add Up for Everyone</title>
   <dc:creator>Joshua Lim</dc:creator>
