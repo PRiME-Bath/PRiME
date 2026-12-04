@@ -12,4 +12,10 @@ The **P**ractice and **R**esearch **i**n **M**athematical sciences **E**ducation
 
 We conduct innovative practice and research on mathematical teaching and learning, develop and test new instructional strategies and educational tools, collaborate with schools and educational institutions to implement best practices, and host workshops and seminars to share our findings and foster a community of educators and researchers.
 
-If you would like to subscribe the PRiME mailing list, please follow this [link](https://lists.bath.ac.uk/sympa/info/prime) or contact us on [PRiME@bath.ac.uk](mailto:PRiME@bath.ac.uk).  You will receive emails for upcoming PRiME seminars or information about some other relevant events.
+If you would like to subscribe the PRiME mailing list, please contact us on [PRiME@bath.ac.uk](mailto:PRiME@bath.ac.uk) or follow these steps:
+
++ From the email you would like to subscribe from, start a new email with the recipient address [sympa@lists.bath.ac.uk](mailto:sympa@lists.bath.ac.uk)
++ In the subject line, type `subscribe prime FirstName LastName`
++ Make sure the body of the email is *completely blank* (remove any automatic signatures).
+
+You will receive emails for upcoming PRiME seminars and workshops, or information about some other relevant events.
