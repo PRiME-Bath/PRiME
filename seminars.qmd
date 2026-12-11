@@ -13,7 +13,7 @@ The seminar schedule will be updated throughout the year and can be accessed on 
 | 03/02/2027 | [Michael Grove](https://www.birmingham.ac.uk/staff/profiles/maths/grove-michael) | University of Birmingham | [What Is a Mathematics Degree For? Skills and Judgement in an Age of AI](#MG-03-02-2027) |
 | 10/02/2027 | [Joel Haddley](https://www.liverpool.ac.uk/people/joel-haddley) | University of Liverpool | [TBD](#JH-10-02-2027) |
 | 03/03/2027 | [James Foadi](https://researchportal.bath.ac.uk/en/persons/james-foadi/) | University of Bath | [TBD](#JF-03-03-2027) |
-| 24/03/2027 | [Mason Pember](https://researchportal.bath.ac.uk/en/persons/mason-pember/) & [Tobias Barker](https://researchportal.bath.ac.uk/en/persons/tobias-barker/) | University of Bath | [TBD](#MPTB-24-03-2027) |
+| 21/04/2027 | [Mason Pember](https://researchportal.bath.ac.uk/en/persons/mason-pember/) & [Tobias Barker](https://researchportal.bath.ac.uk/en/persons/tobias-barker/) | University of Bath | [Teaching Showcase](#MPTB-21-04-2027) |
 ***
 
 # Seminars
@@ -142,7 +142,7 @@ TBD
 
 ***
 
-### **24/03/2027** TBD {#MPTB-24-03-2027}
+### **21/04/2027** Teaching Showcase {#MPTB-21-04-2027}
 :::{.columns}
 :::{.column width=10%}
 ![](images/Logos/Bath-Logo.png){width=100%}
